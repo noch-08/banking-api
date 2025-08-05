@@ -3,6 +3,7 @@ package kh.edu.cstad.mbapi.security;
 import kh.edu.cstad.mbapi.domain.User;
 import kh.edu.cstad.mbapi.repository.UserRepository;
 import lombok.RequiredArgsConstructor;
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.security.core.userdetails.UserDetailsService;
 import org.springframework.security.core.userdetails.UsernameNotFoundException;
@@ -11,7 +12,8 @@ import org.springframework.stereotype.Service;
 @Service
 @RequiredArgsConstructor
 public class UserDetailServiceImpl implements UserDetailsService {
-    private final UserDetailsService userDetailsService;
+//    @Autowired
+//    private final UserDetailsService userDetailsService;
     private final UserRepository userRepository;
 
     @Override
